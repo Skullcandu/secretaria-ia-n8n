@@ -38,7 +38,7 @@ flowchart LR
 
 1. **Clonar el repositorio y preparar variables de entorno:**
    ```bash
-   git clone [https://github.com/Skullcandu/secretario-ia-n8n.git](https://github.com/Skullcandu/secretario-ia-n8n.git)
+   git clone [https://github.com/Skullcandu/secretaria-ia-n8n.git]
    cd secretario-ia-n8n
    cp .env.example .env
    ```
