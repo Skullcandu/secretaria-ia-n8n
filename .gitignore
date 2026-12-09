@@ -1,0 +1,5 @@
+.env
+n8n_data/
+*.sqlite
+*.log
+.DS_Store
